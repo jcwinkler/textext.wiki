@@ -2,11 +2,13 @@
 
 After installation of TexText the extension menu in Inkscape will contain a new entry named *Tex Text*.
 
-![Extension entry](https://github.com/textext/textext/blob/master/docs/readme-images/inkscape-extension-winxp.png)
+![Extension entry](https://github.com/textext/textext/blob/master/docs/wiki-resources/inkscape-extension-winxp.png)
 
 When you select it, a dialog will appear that lets you enter any LaTeX code you want (presumably your formula). 
 
 ## Dialog overview
+
+![Annotated TexText dialog](https://github.com/textext/textext/blob/master/docs/wiki-resources/textext-dialog-annotated.png)
 
 You enter your LaTeX code into the edit box (5). In the case you installed PyGTK it will show you line and column numbers. If you additionally insalled PyGTKSourceView it will also highlight the syntax with colors. You can add any valid and also multiline LaTeX code. Be aware of including the required packages in the *preamble file* if you use special commands in your code that rely on such packages. The preamble file can be choosen by the selector (1). The default preamble file shipped with TexText includes the following packages:
 ```latex
@@ -64,6 +66,8 @@ If you have re-sized the SVG output in Inkscape *without* keeping the proportion
 
 ## The alignment of the output
 When you edit existing nodes it is likely that the size of the produced output will change, for example if you modify the input `$\sin(x)$` to `$\int\sin(x)\text{d}x$`. The entries of the spinbox (4) determine how the new node is aligned relatively to the old node. The default behaviour is `middle center`. Available options are: `top left`, `middle left`, `bottom left`, `top center`, `middle center`, `bottom center`, `top right`, `middle right`, `bottom right`.
+
+![Alignment example](https://github.com/textext/textext/blob/master/docs/wiki-resources/textext-alignment-example.png)
 
 Of course, the content of the groupbox (4) is only available when editing existing nodes.
 
