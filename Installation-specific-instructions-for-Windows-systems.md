@@ -20,15 +20,17 @@ To install _TexText_ on a Windows system execute the following steps (**Note:** 
 	- Inkscape 0.92.0 and 0.92.1 (64- and 32-bit): [PyGTK-2.24.2-Python-2.7-Inkscape-0.92.zip](https://github.com/textext/textext/releases/download/0.7/PyGTK-2.24.2-Python-2.7-Inkscape-0.92.zip)
 	- Inkscape 0.91 and 0.48 (64- and 32-bit): [PyGTK-2.24.2-Python-2.6-Inkscape-0.48+0.91.zip](https://github.com/textext/textext/releases/download/0.7/PyGTK-2.24.2-Python-2.6-Inkscape-0.48+0.91.zip)
 
-4. Install a converter for the pdf -> svg conversion. You have two options: `pstoedit + ghostscript` or `pdf2svg` :
-	4a. **pstoedit + ghostscript** (recommended on Windows systems): Install 
+4. Install a converter for the pdf -> svg conversion. You have two options: `pstoedit + ghostscript` or `pdf2svg`:
+	
+       
+    4a. **pstoedit + ghostscript** (recommended on Windows systems): Install 
 	
 	- `pstoedit`Version 3.**71**. The installers for _pstoedit_ are `pstoeditsetup-win32.exe` (32-bit) or `pstoeditsetup-x64.exe` (64-bit) which can be found under [https://sourceforge.net/projects/pstoedit/files/pstoedit/3.70](https://sourceforge.net/projects/pstoedit/files/pstoedit/3.71). **DO NOT install pstoedit 3.70!!**
 	- `ghostscript` Version 9.**23**. The installers for *Ghostscript* `gs923w32.exe` (32-bit) or `gs923w64.exe` (64-bit) can be downloaded from the [Artifex GitHub Repo](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases): [32-bit](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs923/gs923w32.exe) and [64-bit](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs923/gs923w64.exe
 ) **DO NOT install ghostscript 9.21 or 9.22!!**
 
-	4a. **pdf2svg** Unzip [https://github.com/jalios/pdf2svg-windows/archive/master.zip](https://github.com/jalios/pdf2svg-windows/archive/master.zip) into  a directory of your choice and add this directory to your system path.
+	4b. **pdf2svg** Unzip [https://github.com/jalios/pdf2svg-windows/archive/master.zip](https://github.com/jalios/pdf2svg-windows/archive/master.zip) into  a directory of your choice and add one of the subdirectories `dist-64bits`or `dist-32bits` to your system path according to your architecture.
 		
-4. Finally, to enable the preview feature of TexText, you need to install ImageMagick. The installers are`ImageMagick-7.0.7-33-Q16-x86-static.exe` (32-bit) or `ImageMagick-7.0.7-33-Q16-x64-static.exe`(64-bit)  which can be downloaded from [ftp://ftp.imagemagick.org/pub/ImageMagick/binaries](ftp://ftp.imagemagick.org/pub/ImageMagick/binaries). More recent versions may work, too.
+5. Finally, to enable the preview feature of TexText, you need to install ImageMagick. The installers are`ImageMagick-7.0.7-33-Q16-x86-static.exe` (32-bit) or `ImageMagick-7.0.7-33-Q16-x64-static.exe`(64-bit)  which can be downloaded from [ftp://ftp.imagemagick.org/pub/ImageMagick/binaries](ftp://ftp.imagemagick.org/pub/ImageMagick/binaries). More recent versions may work, too.
 
-Congratulations, you're done! [Show Usage...](https://github.com/jcwinkler/textext/wiki/usage)
+Congratulations, you're done! [Show Usage...](https://github.com/textext/textext/wiki/usage)
