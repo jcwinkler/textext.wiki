@@ -32,4 +32,4 @@ Extract the package.  A directory with the name  `textext-x.y.z`will be created.
 
 	- `imagemagick`
 
-Congratulations, you're done! [Show Usage...](https://github.com/jcwinkler/textext/wiki/usage)
+Congratulations, you're done! [Show Usage...](https://github.com/textext/textext/wiki/usage)
