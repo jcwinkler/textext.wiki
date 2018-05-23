@@ -50,7 +50,7 @@ in your preamble file. Some things to be kept in mind:
 - Windows: `xelatex`tends to be very slow on Windows machines, see this post on [Stackexchange](https://tex.stackexchange.com/questions/357098/compiling-tex-files-with-xelatex-is-insanely-slow-on-my-windows-machine/357100).
 
 ## The scaling of the output
-In most of the case you will need to adjust the size of the produced SVG output to match the conditions of your drawing. This can be done by two methods:
+In most of the cases you will need to adjust the size of the produced SVG output to match the conditions of your drawing. This can be done by two methods:
 
  1. After compilation adjust the size of the SVG output using the mouse in Inkscape. You should lock the width and height to keep the proportion. Be careful to not break the group!
  2. Before compilation you specifiy a scale factor in the spinbox of the groupbox (3).
@@ -59,7 +59,7 @@ Both methods are fully compatible. If you scale your SVG output in Inkscape the 
 
 There are two additional buttons in the groupbox (3):
 
- - *Reset*: This button is only available when re-editing existing TexText nodes. It resets the scale factor to the value the code has been compiled with the last time. This is useful when playing aroung with the scale factor and decide to not change the scale factor.
+ - *Reset*: This button is only available when re-editing existing TexText nodes. It resets the scale factor to the value the code has been compiled with the last time. This is useful when playing around with the scale factor and decide to not change the scale factor.
  - *As previous*: This button sets the scale factor of the currently edited node to the value of the node which has been edited previously. This is useful when you found a scale factor to be suitable and want to apply this scale factor also to any new or existing nodes you open for editing.
 
 If you have re-sized the SVG output in Inkscape *without* keeping the proportions the re-compiled output will be placed with correct proportions according to the [alignment](#the-alignment-of-the-output).
