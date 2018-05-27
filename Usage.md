@@ -30,7 +30,7 @@ This will be typeset, converted to SVG and inserted into your Inkscape document.
 
 There are additional settings which can be  adjusted to your needs:
 
- - The TeX command to be used for compiling your code. Possible options are: `pdflatex`, `xelatex`, `lualatex`. See section [Available TeX compilers](#available-tex-compilers) for more details.
+ - The TeX command to be used for compiling your code (group box (2)). Possible options are: `pdflatex`, `xelatex`, `lualatex`. See section [Available TeX compilers](#available-tex-compilers) for more details.
  - The scale factor (group box (3)). See section [The scaling of the output](#the-scaling-of-the-output).
  - The alignment relative to the previous version of your code (group box (4), only available when re-editing your code). See section [The alignment of the output](#the-alignment-of-the-output).
  - The coloring of the output using TeX commands or Inkscape settings. See section [The colorization of the output](#the-colorization-of-the-output).
@@ -56,6 +56,10 @@ In most of the cases you will need to adjust the size of the produced SVG output
  2. Before compilation you specifiy a scale factor in the spinbox of the groupbox (3).
 
 Both methods are fully compatible. If you scale your SVG output in Inkscape the numerical value of the spinbox will be adjusted appropriately when you open TexText on that node later. In both cases the scale factor is preserved when you re-edit your code. 
+
+A scale factor of 1 means that the output is sized as it would appear in a regular LaTeX document, i.e., a font size  of `x pt` in LaTex matches that of `x pt` in Inkscape:
+
+![Font size example](https://github.com/textext/textext/blob/master/docs/wiki-resources/texttext-fontsize-example.png)
 
 There are two additional buttons in the groupbox (3):
 
