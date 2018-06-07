@@ -1,4 +1,12 @@
 # Installation specific instructions for Linux systems
+
+
+## Important:
+
+Do not use Inkscape from Canonical's `snap` package management! If you have it installed via `snap` uninstall it via `snap remove inkscape` and install it via the classic way: `sudo apt-get install inkscape`. This problem affects ALL Inkscape extensions!
+
+## Step-by-step instructions
+
 To install _TexText_ on a Linux system execute the following steps:
 
  1. Make sure that a Python 2.7 distribution is installed and found by your system (usually installed by the package `python2.7` .
