@@ -26,7 +26,7 @@ Extract the package.  A directory with the name  `textext-x.y.z`will be created.
 	- `pstoedit`
 	- `ghostscript` (should be already included by your LaTeX distribution)
 	
-	**Important**: If you use pstoedit 3.70 you **MUST NOT** install ghostscript 9.21 or 9.22. This combination fails to produce svg output on most distributions (See [bitbucket issue 48](https://bitbucket.org/pitgarbe/textext/issues/48/ghostscript-still-bug-under-linux)). Recommended is the combination *pstoedit 3.70 + ghostscript 9.20 or 9.23* or *pstoedit 3.71 and ghotscript 9.23*. If you are not able to fulfill these requirements (especially on (k)ubuntu 18.04) or pdf -> svg conversion fails with the DELAYBIND error use pdf2svg instead! Please report any observations or problems in [issue #30](https://github.com/textext/textext/issues/30).
+	**Important**: If you use pstoedit 3.70 you **MUST NOT** install ghostscript 9.22. This combination fails to produce svg output on most distributions (See [bitbucket issue 48](https://bitbucket.org/pitgarbe/textext/issues/48/ghostscript-still-bug-under-linux)). Recommended is the combination *pstoedit 3.70 + ghostscript 9.21 or 9.23* or *pstoedit 3.71 and ghotscript 9.2x*. If you are not able to fulfill these requirements (**especially on (k)ubuntu 18.04**) or pdf -> svg conversion fails with the DELAYBIND error **use pdf2svg** instead! Please report any observations or problems in [issue #30](https://github.com/textext/textext/issues/30).
 
 4. Finally, to enable the preview feature of TexText, you need to install the package
 
