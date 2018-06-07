@@ -5,6 +5,6 @@
 *  Important: If you use Inkscape 0.92 on Windows please ensure that the python 2.7 interpreter has been selected during the installation of Inkscape (by default this is the case). 
 
 # Platform specfic
-* [Linux](https://github.com/jcwinkler/textext/wiki/Installation-specific-instructions-for-Linux-systems)
-* [Windows](https://github.com/jcwinkler/textext/wiki/Installation-specific-instructions-for-Windows-systems)
+* [Linux](https://github.com/textext/textext/wiki/Installation-specific-instructions-for-Linux-systems)
+* [Windows](https://github.com/textext/textext/wiki/Installation-specific-instructions-for-Windows-systems)
 * MacOS
