@@ -80,3 +80,32 @@ Of course, the content of the groupbox (4) is only available when editing existi
 There are two ways for colorization of the output:
 1. The most natural way is to select the produced SVG output in Inkscape and set the fill ***and*** the contour color to the same value according to your needs. When you re-compile your node this color will be presevered as long as you do not use any color specifications in your LaTeX code. You can also colorize characters individually be selecting them with the mouse after having pressed F2. Be careful not to break the group. However, this character individual colorization *will not* be kept after re-compilation.
 2. Alternatively, you can use LaTeX commands like `\textcolor` in your code to colorize the node according to your needs. If you use such commands any colorization done by Inkscape will be lost after re-compilation. This method is the recommended one if you would like a character wise colorization of your output.
+
+
+## Using specific font sizes or special fonts
+
+### Explicit setting of font size
+If you want the font size of your compiled LaTeX code to be of a specific size then you have to do two things:
+
+1. Set the scale factor of the node to 1.0
+
+2. Enter your code as following if you want to have a 14pt sized font for the text `This is my Text`:
+
+   ```latex
+   \fontsize{14pt}{1em}{\selectfont This is my Text.}
+   ```
+
+	The resulting text should be of equal height as if has been typeset directly in Inkscape.
+   
+### Selection of special fonts
+Usually your code is typeset in the LaTeX standard fonts. As usual, you can use commands like `\textbf{}`, `\textsf{}` etc. in your code. If you want to select a special font, e.g. the beloved *Times New Roman* from MS Word, then proceed as follows:
+
+1. Open the file `default_packages.tex` which resides in the extension subdirectory (`%USERPROFILE%\AppData\Roaming\Inkscape` on Windows, `~/.config/inkscape/extensions/` on Linux) and enter the following two lines:
+
+   ```latex
+   \usepackage{fontspec}
+   
+   \setmainfont{Times New Roman}
+   ```
+
+2. Save the file and recompile your node. You can also define different preamble files and load them dependent on your node, see [Dialog overview](#dialog-overview).
