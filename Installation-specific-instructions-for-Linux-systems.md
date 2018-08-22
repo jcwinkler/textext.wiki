@@ -25,6 +25,7 @@ Extract the package.  A directory with the name  `textext-x.y.z`will be created.
 	- python-tk
 
 3. Install a converter for the pdf -> svg conversion. Again you have two options: `pdf2svg` or `pstoedit + ghostscript`:
+	
 	4a. **pdf2svg** (recommended on the Linux platform): Install the package
 	
 	- `pdf2svg`
