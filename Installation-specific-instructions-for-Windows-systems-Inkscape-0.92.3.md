@@ -19,9 +19,9 @@
 	4a. **pstoedit + ghostscript** (recommended on Windows systems): Install 
 
 	- **pstoedit Version 3.73** or later from [https://sourceforge.net/projects/pstoedit/files/pstoedit/3.73/](https://sourceforge.net/projects/pstoedit/files/pstoedit/3.73/) (`pstoeditsetup_x64.exe` or `pstoeditsetup_win32.exe`). 
-	- **ghostscript Version 9.23** from the [Artifex GitHub Repo](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases): 
-		- [gs923w64.exe 64-bit](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs923/gs923w64.exe)
-		- [gs923w32.exe 32-bit](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs923/gs923w32.exe)
+	- **ghostscript Version 9.25** from the [Artifex GitHub Repo](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases): 
+		- [gs925w64.exe 64-bit](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs925/gs925w64.exe)
+		- [gs925w32.exe 32-bit](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs925/gs925w32.exe)
 
 		**DO NOT install ghostscript 9.22!!**
 
@@ -29,10 +29,10 @@
 
 5. Finally, to enable the preview feature of TexText, you need to install ImageMagick from [ftp://ftp.imagemagick.org/pub/ImageMagick/binaries](ftp://ftp.imagemagick.org/pub/ImageMagick/binaries). The installers are
 
-	- `ImageMagick-7.0.7-33-Q16-x64-static.exe`(64-bit) or
-	- `ImageMagick-7.0.7-33-Q16-x86-static.exe` (32-bit)
+	- `ImageMagick-7.0.8-14-Q16-x64-static.exe`(64-bit) or
+	- `ImageMagick-7.0.8-14-Q16-x86-static.exe` (32-bit)
 
-	More recent versions may work, too.
+	More recent versions will most likely work, too.
 
 **Remark:** The 32-bit version of Inkscape is able to use the 64-bit versions ofpstoedit, ghostscript, pdf2svg, and ImageMagick and vice versa.
 

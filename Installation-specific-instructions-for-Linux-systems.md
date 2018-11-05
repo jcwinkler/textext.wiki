@@ -41,4 +41,6 @@ Extract the package.  A directory with the name  `textext-x.y.z`will be created.
 
 	- `imagemagick`
 
+	**Important**: Default policy of `imagemagick` in recent distributions [needs to be adjusted](https://github.com/textext/textext/wiki/Common-issues#preview-is-not-working-but-imagemagick-is-installed) 
+
 Congratulations, you're done! [Show Usage...](https://github.com/textext/textext/wiki/usage)
